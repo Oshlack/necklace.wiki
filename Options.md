@@ -2,10 +2,10 @@
 ```
 <path_to_necklace>/tools/bin/bpipe run [options] <path_to_necklace>/necklace.groovy <config_file>
 ```
-## Useful Options
-  * _-n <arg>_  the number of threads
-  * _-r_ create a html report of the running time for the pipeline.
-  * _-p blah=blah_ set a necklace option (see below). e.g. -p "variable=value"
+## Options
+  * **_-n <arg>_**  - the number of threads
+  * **_-r_** - create a html report of the running time for the pipeline.
+  * **_-p blah=blah_** - set a necklace option (see below). e.g. -p "variable=value"
 
 
 ## Bpipe commands
