@@ -5,11 +5,15 @@
 ## Useful Options
   * _-n <arg>_  the number of threads
   * _-r_ create a html report of the running time for the pipeline.
-  * _-p_ blah=blah_ set a necklace option (see below). e.g. -p "variable=value"
+  * _-p blah=blah_ set a necklace option (see below). e.g. -p "variable=value"
 
 
 ## Bpipe commands
-Useful bpipe commands:
+In addition to "run" bpipe has a number of useful command to check on and control jobs, which are be run like so:
+```
+<path_to_necklace>/tools/bin/bpipe [command]
+```
+Useful commands:
   * _**run**_ - run the pipeline!
   * _**test**_ - print the next stage in the pipeline which will be run (without actually running it). This is useful for debugging
   * _**retry**_ - reruns the pipeline using the same options as the previous run
