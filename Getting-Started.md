@@ -25,13 +25,14 @@ reads_R1="<path>/<sample_1_read_end_1>.fastq.gz,<path>/<sample_2_read_end_1>.fas
 reads_R2="<path>/<sample_1_read_end_2>.fastq.gz,<path>/<sample_2_read_end_2>.fastq.gz,...."
 
 //The reference genome and its annotation
-annotation="<path>/<annotation_1>.gtf, <path>/<annotation_2>.gtf"
+annotation="<path>/<annotation_1>.gtf <path>/<annotation_2>.gtf ..."
 genome="<path>/<genome>.fa"
 
 //The genome and annotation of a related species
 genome_related_species="<path>/<genome_related_species>.fa"
 annotation_related_species="<path>/<annotation_related_species>.gtf"
    ```
-
+  2. Necklace is a bpipe pipeline and therefore runs through bpipe. It can be run will the following command:
+   ``` <path_to_necklace>/tools/bin/bpipe run <path_to_necklace>/necklace.groovy <configuration file>
 
 
