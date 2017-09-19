@@ -10,11 +10,28 @@
   ./install_linux64.sh
   ```
    This will install all required software, such as the HISTAT2 aligner, StringTie and Trinity assembler.
-   4. Check that all tools were installed correctly
+  4. Check that all tools were installed correctly
    ```
    cat tools.groovy
    ```
    All paths in this file should be set. If a path is missing, you will need to manually install the software the provide the path to the command in tools.groovy. If you wish to use a different version of a tools than those installed automatically, you can modify the path as needed (for example if you are running on a cluster with modules installed).
 
 ## Running
+
+  1. Set up a configuration file with paths to the input data. The paths may either be absolute or relative (to the directory where you will run necklace from). Use the following as a template:
+   ```
+// sequencing data
+reads_R1="<path>/<sample_1_read_end_1>.fastq.gz,<path>/<sample_2_read_end_1>.fastq.gz,...."
+reads_R2="<path>/<sample_1_read_end_2>.fastq.gz,<path>/<sample_2_read_end_2>.fastq.gz,...."
+
+//The reference genome and its annotation
+annotation="<path>/<annotation_1>.gtf, <path>/<annotation_2>.gtf"
+genome="<path>/<genome>.fa"
+
+//The genome and annotation of a related species
+genome_related_species="<path>/<genome_related_species>.fa"
+annotation_related_species="<path>/<annotation_related_species>.gtf"
+   ```
+
+
 
