@@ -1,6 +1,6 @@
 ## Installation
 
-  1. [https://github.com/nadiadavidson/necklace/releases](Download the latest release)
+  1. [Download the latest release](https://github.com/nadiadavidson/necklace/releases)
   2. Unzip and untar the package in an appropriate directory:
   ```
   tar -zxvf <filename> 
