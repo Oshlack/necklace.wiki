@@ -33,6 +33,7 @@ genome_related_species="<path>/<genome_related_species>.fa"
 annotation_related_species="<path>/<annotation_related_species>.gtf"
    ```
   2. Necklace is a bpipe pipeline and therefore runs through bpipe. It can be run will the following command:
-   ``` <path_to_necklace>/tools/bin/bpipe run <path_to_necklace>/necklace.groovy <configuration file>
-
+   ``` 
+<path_to_necklace>/tools/bin/bpipe run <path_to_necklace>/necklace.groovy <configuration file>
+   ```
 
