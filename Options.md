@@ -5,10 +5,10 @@
 ## Options
   * **_-n \<arg\>_**  - the number of threads
   * **_-r_** - create a html report of the running time for the pipeline.
-  * **_-p blat_minIdentity=<value>_** - set the minIdentity option for blat when aligning de novo assembled contigs to the genome-based superTranscriptome. Default=98
-   * **_-p blat_minScore=<value>_** - set the minScore option for blat when aligning de novo assembled contigs to the genome-based superTranscriptome. Default=200
-   * **_-p rel_blat_minScore=<value>_** - set the minScore option for blat when aligning the genome-based superTranscriptome of the related species against the species of interest (translated sequence). Default=200
-   * **_-p de_novo_assembly_max_memory=<value>_** - set the max_memory option for Trinity assembly. Default=50G
+  * **_-p blat_minIdentity=\<value\>_** - set the minIdentity option for blat when aligning de novo assembled contigs to the genome-based superTranscriptome. Default=98
+   * **_-p blat_minScore=\<value\>_** - set the minScore option for blat when aligning de novo assembled contigs to the genome-based superTranscriptome. Default=200
+   * **_-p rel_blat_minScore=\<value\>_** - set the minScore option for blat when aligning the genome-based superTranscriptome of the related species against the species of interest (translated sequence). Default=200
+   * **_-p de_novo_assembly_max_memory=\<value\>_** - set the max_memory option for Trinity assembly. Default=50G
 
 ## Bpipe commands
 In addition to "run" bpipe has a number of useful command to check on and control jobs. Usage:
