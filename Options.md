@@ -3,7 +3,7 @@
 <path_to_necklace>/tools/bin/bpipe run [options] <path_to_necklace>/necklace.groovy <config_file>
 ```
 ## Options
-  * **_-n <arg>_**  - the number of threads
+  * **_-n ``<arg>''_**  - the number of threads
   * **_-r_** - create a html report of the running time for the pipeline.
   * **_-p blat_minIdentity=<value>_** - set the minIdentity option for blat when aligning de novo assembled contigs to the genome-based superTranscriptome. Default=98
    * **_-p blat_minScore=<value>_** - set the minScore option for blat when aligning de novo assembled contigs to the genome-based superTranscriptome. Default=200
