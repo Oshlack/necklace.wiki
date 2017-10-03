@@ -18,7 +18,7 @@
 
 ## Running
 
-  1. Set up a configuration file with paths to the input data. The paths may either be absolute or relative (to the directory where you will run necklace from). Use the following as a template:
+  1. Set up a configuration file with paths to the input data. The paths may either be absolute or relative (to the directory where you will run necklace from). Use the following as a template (or copy the version which comes with necklace, input_template.config) :
    ```
 // sequencing data
 reads_R1="<path>/<sample_1_read_end_1>.fastq.gz,<path>/<sample_2_read_end_1>.fastq.gz,...."
