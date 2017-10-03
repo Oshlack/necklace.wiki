@@ -14,7 +14,7 @@
    ```
    cat tools.groovy
    ```
-   All paths in this file should be set. If a path is missing, you will need to manually install the software the provide the path to the command in tools.groovy. If you wish to use a different version of a tools than those installed automatically, you can modify the path as needed (for example if you are running on a cluster with modules installed).
+   All paths in this file should be set. If a path is missing, you will need to manually install the software then provide the path to the command in tools.groovy. If you wish to use a different version of a tools than those installed automatically, you can modify the path as needed (for example if you are running on a cluster with modules installed).
 
 ## Running
 
@@ -32,7 +32,7 @@ genome="<path>/<genome>.fa"
 genome_related_species="<path>/<genome_related_species>.fa"
 annotation_related_species="<path>/<annotation_related_species>.gtf"
    ```
-  2. Necklace is a bpipe pipeline and therefore runs through bpipe. It can be run will the following command:
+  2. Necklace is a bpipe pipeline and therefore runs through bpipe. It can be run with the following command:
    ``` 
 <path_to_necklace>/tools/bin/bpipe run <path_to_necklace>/necklace.groovy <configuration file>
    ```
