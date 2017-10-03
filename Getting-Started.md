@@ -39,5 +39,5 @@ annotation_related_species="<path>/<annotation_related_species>.gtf"
 
 ## Testing
 
-See our (demo)[Small-Demo] for a small dataset with which to test the installation and see what the output looks like.
+See our [demo](Small-Demo) for a small dataset with which to test the installation and see what the output looks like.
 
