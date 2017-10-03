@@ -37,3 +37,7 @@ annotation_related_species="<path>/<annotation_related_species>.gtf"
 <path_to_necklace>/tools/bin/bpipe run <path_to_necklace>/necklace.groovy <configuration file>
    ```
 
+## Testing
+
+See our (demo)[Small-Demo] for a small dataset with which to test the installation and see what the output looks like.
+
