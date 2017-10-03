@@ -1,8 +1,8 @@
 Necklace is a new software pipeline so we expect to encounter some bugs etc. as its use increases. We value feedback, so please report any issues and feel free to ask us any questions.
 
 The best way to contact us is either of the following:
-* Report the issue through our [google group]() (that way others with similar issues can track progress)
-* Submit an "issue" through github (top tab)
+* Report the issue through our [google group](https://groups.google.com/forum/#!categories/oshlack-lab/necklace) (that way others with similar issues can track progress)
+* Submit an [issue](https://github.com/Oshlack/necklace/issues) through github
 
 Please supply enough information that we can reproduce the error. For example:
 * What command you ran
