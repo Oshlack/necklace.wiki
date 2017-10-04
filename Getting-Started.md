@@ -3,7 +3,11 @@
   1. [Download the latest release](https://github.com/nadiadavidson/necklace/releases)
   2. Unzip and untar the package in an appropriate directory:
   ```
-  tar -zxvf <filename> 
+  tar -zxvf <filename>
+  ```
+  or
+  ```
+  unzip <filename>
   ```
   3. Change into the necklace subdirectory and run the install script for linux:
   ```
