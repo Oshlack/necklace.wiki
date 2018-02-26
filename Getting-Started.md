@@ -18,7 +18,9 @@
    ```
    cat tools.groovy
    ```
-   All paths in this file should be set. If a path is missing, you will need to manually install the software then provide the path to the command in tools.groovy. If you wish to use a different version of a tools than those installed automatically, you can modify the path as needed (for example if you are running on a cluster with modules installed).
+   All paths in this file should be set. If a path is missing, you will need to manually install the software then provide the path to the command in tools.groovy. 
+
+If you wish to specify your own installation of a tool (for example if you are running on a cluster with modules installed), you can modify the paths in tools.groovy as needed. Note that the installation script will generate the file "tools.groovy" when it runs. However, please note that Necklace might not work with different version numbers of tools (for example earlier versions of Trinity don't include all the options that Necklace expects).
 
 ## Running
 
