@@ -1,6 +1,6 @@
 ## Requirements
 * bash command line
-* Java 1.8 - You can also use earlier versions of Java, but need to perform de novo transcriptome assembly outside Necklace. see [Options](https://github.com/Oshlack/necklace/wiki/Options)
+* Java 1.8 - You can also use earlier versions of Java, but need to perform de novo transcriptome assembly outside Necklace. See [Options](https://github.com/Oshlack/necklace/wiki/Options).
 * wget - Only required for installing Necklace and not for running it. If the required tools are installed manually, this is not needed.
 * g++
 
