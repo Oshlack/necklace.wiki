@@ -1,3 +1,9 @@
+## Requirements
+* bash command line
+* Java 1.8
+* wget
+* g++
+
 ## Installation
 
   1. [Download the latest release](https://github.com/nadiadavidson/necklace/releases)
@@ -12,6 +18,10 @@
   3. Change into the necklace subdirectory and run the install script for linux:
   ```
   ./install_linux64.sh
+  ```
+  or for MacOS:
+  ```
+  ./install_mac.sh
   ```
    This will install all required software, such as the HISTAT2 aligner, StringTie and Trinity assembler.
   4. Check that all tools were installed correctly
