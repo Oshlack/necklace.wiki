@@ -17,4 +17,4 @@ Yes, the workaround here is to specify human as the related species, as Necklace
 
 # Can I run Necklace with a different version of Java? 
 
-As long as bpipe executes with the version of Java you have, you may still run Necklace even without Java 1.8. However, you will be required to run de novo assembly yourself (using whatever assembler you prefer) and should pass the assembly filename to Necklace (see [Options]).
+As long as bpipe executes with the version of Java you have, you may still run Necklace even without Java 1.8. However, you will be required to run de novo assembly yourself (using whatever assembler you prefer) and should pass the assembly filename to Necklace (see [Options](Options)).
