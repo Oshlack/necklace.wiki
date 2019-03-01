@@ -13,7 +13,7 @@ For follow on analyses, please refer the relevant bioconductor packages. For exa
 
 The count tables can be used exactly like the "count.txt" tables generated from genome-only based analysis, such as those created by featureCounts for which there are many examples on the internet. Here are a few examples of R code
 to get you started with analysing the count data:
-[Differential gene expression with EdgeR](https://github.com/Oshlack/Corset/wiki/Example#run-edger),[Differential transcript usage with DEXSeq](https://github.com/Oshlack/superTranscript_paper_code/blob/master/differential_isoform_usage/DEXY.R),[Differential transcript usage with DiffSplice](https://github.com/Oshlack/Lace/wiki/Example%3A-Differential-Transcript-Usage-on-a-non-model-organism#step-9-run-your-dtu-pipeline)
+[Differential gene expression with EdgeR](https://github.com/Oshlack/Corset/wiki/Example#run-edger), [Differential transcript usage with DEXSeq](https://github.com/Oshlack/superTranscript_paper_code/blob/master/differential_isoform_usage/DEXY.R), [Differential transcript usage with DiffSplice](https://github.com/Oshlack/Lace/wiki/Example%3A-Differential-Transcript-Usage-on-a-non-model-organism#step-9-run-your-dtu-pipeline)
 
 
 
