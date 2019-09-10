@@ -17,6 +17,8 @@
   * **_-p featurecount_block_options="\<options\>"_** - This string will be passed to featureCounts when counting reads in blocks. See [featureCounts documentation](http://bioinf.wehi.edu.au/featureCounts/) for full options. Default: "--primary -p -fraction -O".
   * **_-r_** - create a html report of the running time for the pipeline.
 
+All the option above beginning with '-p', can alternatively be specified in the configuration file (without the '-p')
+
 ## Bpipe commands
 In addition to "run" bpipe has a number of useful command to check on and control jobs. Usage:
 ```
