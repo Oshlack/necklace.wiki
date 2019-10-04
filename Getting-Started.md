@@ -40,14 +40,18 @@ Use the following as a template (or copy the version which comes with necklace, 
 // sequencing data
 reads_R1="<path>/<sample1_readEnd1>.fastq.gz,<path>/<sample2_readEnd1>.fastq.gz,...."
 reads_R2="<path>/<sample1_readEnd2>.fastq.gz,<path>/<sample2_readEnd2>.fastq.gz,...."
+//leave reads_R2="" for single end reads
 
 //The reference genome and its annotation
 annotation="<path>/<annotation_1>.gtf <path>/<annotation_2>.gtf ..."
 genome="<path>/<genome>.fa"
 
 //The genome and annotation of a related species
-genome_related_species="<path>/<genome_related_species>.fa"
-annotation_related_species="<path>/<annotation_related_species>.gtf"
+proteins_related_species="<path>/<related_species_protein_sequences>.fa"
+
+//Other Necklace options such as pre-assemblies and tools specific options can
+//be specified in this file or on the command line
+
    ```
   2. Necklace is a bpipe pipeline and therefore runs through bpipe. It can be run with the following command:
    ``` 
