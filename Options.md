@@ -12,7 +12,7 @@
   * **_-p stringtie_merge_options="\<options\>"_** - This string will be passed as the options to StringTie --merge. See [StringTie documentation](https://ccb.jhu.edu/software/stringtie/index.shtml?t=manual) for full options. Default: no options
   * **_-p hisat2_options="\<options\>"_** - This string will be passed as the options to Hisat2. See [Hisat2 documentation](https://ccb.jhu.edu/software/hisat2/manual.shtml) for full options. Default: no options
   * **_-p blat_options="\<options\>"_** - This string will be passed to blat, when the de novo assembly is aligned against the genomic superTranscripts. Default: "-minScore=200 -minIdentity=98".
-  * **_-p blat_related_options="\<options\>"_** - This string will be passed to blat, when the de novo assembly is aligned against the related species. Default: "-t=dnax -q=dnax -minScore=200".
+  * **_-p blat_related_options="\<options\>"_** - This string will be passed to blat, when the de novo assembly is aligned against the related species. Default: "-t=dnax -q=prot -minScore=200 -maxIntron=0".
   * **_-p featurecount_gene_options="\<options\>"_** - This string will be passed to featureCounts when counting reads in genes. See [featureCounts documentation](http://bioinf.wehi.edu.au/featureCounts/) for full options. Default: "--primary -p".
   * **_-p featurecount_block_options="\<options\>"_** - This string will be passed to featureCounts when counting reads in blocks. See [featureCounts documentation](http://bioinf.wehi.edu.au/featureCounts/) for full options. Default: "--primary -p -fraction -O".
   * **_-r_** - create a html report of the running time for the pipeline.
