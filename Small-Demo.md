@@ -3,7 +3,7 @@ Here we provide a small example to demonstrate and test your installation of nec
 
 1. [Download and install](https://github.com/Oshlack/necklace/wiki/Getting-Started) necklace.
 
-2. Download the [sheep demo data files](asserts/sheep_small_demo_data.tar.gz) (about 70MB) and untar:
+2. Download the [sheep demo data files](asserts/sheep_small_demo_data.tar.gz) (about 56MB) and untar:
 `tar -zxvf sheep_small_demo_data.tar.gz`
 
 3. Run necklace using the file data/data.txt:
