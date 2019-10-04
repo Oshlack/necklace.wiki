@@ -35,7 +35,7 @@
 ## Running
 
   1. Set up a configuration file with paths to the input data. The paths may either be absolute or relative (to the directory where you will run necklace from). If the input gzipped fastq files have a different file naming convention than \<sampleID\>_\<ReadEnd\>.fastq.gz, see [Options](Options). 
-Use the following as a template (or copy the version which comes with necklace, input_template.config) :
+Use the following as a template:
    ```
 // sequencing data
 reads_R1="<path>/<sample1_readEnd1>.fastq.gz,<path>/<sample2_readEnd1>.fastq.gz,...."
