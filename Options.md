@@ -17,7 +17,7 @@
   * **_-p featurecount_block_options="\<options\>"_** - This string will be passed to featureCounts when counting reads in blocks. See [featureCounts documentation](http://bioinf.wehi.edu.au/featureCounts/) for full options. Default: "--primary -p -fraction -O".
   * **_-r_** - create a html report of the running time for the pipeline.
 
-All the option above beginning with '-p', can alternatively be specified in the configuration file (without the '-p'). Also see the variables specified at the top of necklace.groovy to see what is settable.
+All the options above beginning with '-p', can alternatively be specified in the configuration file (without the '-p'). Also see the variables specified at the top of necklace.groovy to see what is settable.
 
 ## Bpipe commands
 In addition to "run" bpipe has a number of useful command to check on and control jobs. Usage:
