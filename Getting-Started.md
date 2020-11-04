@@ -46,7 +46,7 @@ reads_R2="<path>/<sample1_readEnd2>.fastq.gz,<path>/<sample2_readEnd2>.fastq.gz,
 annotation="<path>/<annotation_1>.gtf <path>/<annotation_2>.gtf ..."
 genome="<path>/<genome>.fa"
 
-//The genome and annotation of a related species
+//The protein sequences from related species
 proteins_related_species="<path>/<related_species_protein_sequences>.fa"
 
 //Other Necklace options such as pre-assemblies and tools specific options can
